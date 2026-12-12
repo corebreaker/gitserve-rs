@@ -64,7 +64,7 @@ jobs:
 
   coverage:
     docker:
-      - image: corebreaker/rust-devtools-circleci:rust-1.97.0-v0.4.7
+      - image: corebreaker/rust-devtools-circleci:rust-1.97.0-v0.4.8
         auth:
           username: corebreaker
           password: $DOCKERHUB_ACCESS_TOKEN
